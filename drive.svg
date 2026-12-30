@@ -1,0 +1,17 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c0e5ff"/></linearGradient>
+    <linearGradient id="front" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#63d4fc"/><stop offset=".4" stop-color="#2a9bf6"/><stop offset="1" stop-color="#1558ce"/></linearGradient>
+    <linearGradient id="back" x2=".9" y2=".4"><stop stop-color="#2464df"/><stop offset="1" stop-color="#143d9d"/></linearGradient>
+    <linearGradient id="arrow" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e2f9ff"/></linearGradient>
+  </defs>
+  <path fill="#112f7c" d="M8 32Q8 22 19 22H43Q48 22 52 27L59 35H109Q120 35 120 46V103Q120 116 107 116H21Q8 116 8 103Z"/>
+  <path fill="url(#back)" d="M8 29Q8 18 19 18H43Q48 18 52 23L59 31H109Q120 31 120 42V98H8Z"/>
+  <rect x="23" y="23" width="80" height="62" rx="6" fill="#7cf6dc" transform="rotate(-9 63 54)"/>
+  <rect x="19" y="32" width="90" height="62" rx="6" fill="url(#paper)" transform="rotate(4 64 63)"/>
+  <path fill="url(#front)" d="M8 57Q8 46 19 46H109Q120 46 120 57V100Q120 111 108 111H20Q8 111 8 100Z"/>
+  <path fill="none" stroke="#a3eaff" stroke-width="1.8" d="M10 52Q12 47 19 47H109Q116 47 118 52"/>
+  <path fill="#0442ab" opacity=".5" d="M59 79L53 85C48 90 41 83 46 78L60 64Q64 60 68 64L82 78C87 83 80 90 75 85L69 79V96C69 103 59 103 59 96Z"/>
+  <path fill="url(#arrow)" d="M59 76L53 82C48 87 41 80 46 75L60 61Q64 57 68 61L82 75C87 80 80 87 75 82L69 76V93C69 100 59 100 59 93Z"/>
+</svg>
