@@ -58,3 +58,57 @@ footer a:hover{text-decoration:underline}
 .content details:last-of-type{border-bottom:1px solid #d5e0ee}
 .content kbd{padding:.12em .37em;background:white;color:var(--ink);border:1px solid #cadbef;border-bottom-width:2px;border-radius:5px;font-size:.9em}
 @media(max-width:660px){.icons{display:block}.icons dd{margin:.25rem 0 1.2rem}.wide{display:none}}
+
+/* Platform links and download instructions */
+.platform-links{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:.55rem;margin:1.4rem 0 2.2rem;font-size:1rem}
+.platform-links a{background:#f0f7ff;border:1px solid #cbdef6;color:#104f9e;text-decoration:none;border-radius:2rem;padding:.46rem .95rem}
+.platform-links a:hover{color:#123f83;background:#e0eeff}
+.release{width:min(90%,820px);margin:clamp(1.8rem,5vh,4.5rem) auto 2rem;color:#284969}
+.release-heading{text-align:center;margin-bottom:2.1rem}
+.release-heading h1{font-size:clamp(2.25rem,5vw,3.7rem);color:var(--ink)}
+.release-heading p{margin:.75rem auto 0;max-width:43ch;text-wrap:balance;font-size:1.12rem}
+.release .choices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.25rem;background:#e6f1fd;border-radius:1rem;padding:.32rem;font-size:1rem;width:100%}
+.choices a{min-height:2.7rem;padding:.5rem .2rem;border-radius:.72rem;color:#325271;font-weight:620}
+.choices a:hover{background:#f6fbff}
+.release .choices a[aria-current=true]{background:#fff;color:#1058bd;box-shadow:0 1px 4px #173f7821}
+.install{padding:clamp(1.25rem,4vw,2.15rem);border:1px solid #d5e4f4;box-shadow:0 10px 36px #123f750c;background:white;margin:1.1rem auto 0;border-radius:1.3rem;scroll-margin-top:5.5rem;line-height:1.55;font-size:1.025rem}
+.platform-info{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.package-label{border-radius:.55rem;color:#104f9e;background:#eaf4ff;font-size:.95rem;padding:.38rem .85rem;font-weight:660}
+.platform-info h2{font-size:1.75rem;color:var(--ink);letter-spacing:-.04em;line-height:1.18}
+.platform-info .system{font-size:.95rem;color:#476687;margin-top:.35rem}
+.install .get{font-size:1rem;line-height:1.45;padding:.82rem 1.35rem;white-space:nowrap}
+.install h3{font-size:1.15rem;letter-spacing:-.022em;margin:1.45rem 0 .32rem;color:var(--ink)}
+.install .notice{margin-top:1.15rem;border-left:3px solid #5898f3;padding-left:1rem}
+.terminal{border-radius:.9rem;margin:1rem 0 .5rem;background:#102c4c;color:#fff;overflow:hidden}
+.command-bar{min-height:2.9rem;display:flex;align-items:center;justify-content:space-between;color:#c2d9ef;font-size:.88rem;font-weight:600;padding:.36rem .85rem .36rem 1.1rem;border-bottom:1px solid #ffffff20}
+.command-bar>span,.copy{display:inline-flex;gap:.48rem;align-items:center}
+.copy{font:inherit;padding:.31rem .72rem;background:#294564;color:white;border:1px solid #ffffff33;border-radius:.5rem;cursor:pointer}
+.copy svg{width:16px;height:16px}
+.copy:hover{background:#3a618d}
+.copy:focus-visible,.terminal pre:focus-visible{outline:2px solid #fbbc51;outline-offset:2px}
+.terminal pre:focus-visible{outline-offset:-3px}
+.release [hidden]{display:none}
+.terminal pre{margin:0;padding:1.1rem 1.25rem;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;font-size:.94rem}
+.install code{font-family:ui-monospace,"Cascadia Mono","DejaVu Sans Mono",monospace;overflow-wrap:anywhere}
+.install .hint,.resource-links,.release .afterword{font-size:.93rem;color:#476687}
+.install details{margin-top:1.2rem}
+.install summary{cursor:pointer;font-weight:600;color:#165db9}
+.install details p{margin:.68rem 0 0}
+.resource-links{margin-top:1.3rem;padding-top:1rem;border-top:1px solid #e1ecf6;display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1.3rem}
+.resource-links span{margin-right:auto}
+.release .afterword{text-align:center;margin-top:1.5rem}
+@media(max-width:660px){
+ .release{width:92%}
+ .release-heading{margin-bottom:1.4rem}
+ .release-heading p{font-size:1rem}
+ .release .choices{display:flex;flex-wrap:wrap;justify-content:center;font-size:.95rem;gap:.22rem}
+ .choices a{flex:1 0 29%;min-height:2.6rem}
+ .platform-info{display:block}
+ .package-label{display:none}
+ .install .get{width:100%;margin-top:1rem}
+ .platform-info h2{font-size:1.5rem}
+ .install{font-size:1rem;scroll-margin-top:8rem}
+ .terminal pre{font-size:.84rem;padding:.86rem}
+ .command-bar{padding-left:.86rem}
+ .resource-links span{flex-basis:100%}
+}
