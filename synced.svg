@@ -1,0 +1,6 @@
+<!-- SPDX-FileCopyrightText: 2026 DriveDrop contributors -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <circle cx="8" cy="8" r="7.5" fill="#00843d" stroke="#e4ffec" stroke-width=".8"/>
+  <path d="m4 8 2.7 2.8 5.4-5.6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

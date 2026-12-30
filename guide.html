@@ -1,25 +1,61 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>How DriveDrop works</title>
-<meta name="description" content="Browse My Drive, edit files, and understand the sync indicators in GNOME Files.">
-<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#e7f7ff"><link rel="icon" href="drive.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"></head>
-<body class="details"><header><a class="brand" href="index.html"><img src="drive.svg" alt="">DriveDrop</a>
-<nav aria-label="Main"><a href="index.html" class="" >Home</a>
-<a href="download.html" class="" >Release</a>
-<a href="guide.html" class="" aria-current="page">How it works</a>
-<a href="https://github.com/mn2703029/drivedrop-site" class="gh" aria-label="DriveDrop website on GitHub" rel="noreferrer noopener" ><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.7 11.7 0 00-3.69 22.8c.58.1.8-.26.8-.56v-2.2c-3.27.71-3.96-1.38-3.96-1.38-.53-1.36-1.3-1.72-1.3-1.72-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.8 2.75 1.28 3.42.98.1-.76.41-1.28.74-1.58-2.61-.3-5.36-1.3-5.36-5.8 0-1.29.46-2.35 1.22-3.17-.12-.3-.53-1.5.12-3.12 0 0 1-.32 3.23 1.2a11.1 11.1 0 015.86 0c2.24-1.52 3.23-1.2 3.23-1.2.65 1.62.24 2.83.12 3.12.76.82 1.22 1.88 1.22 3.17 0 4.5-2.76 5.49-5.37 5.79.42.36.79 1.08.79 2.17v3.25c0 .31.21.67.8.56A11.7 11.7 0 0012 .6Z"/></svg>GitHub</a></nav></header>
-<main class="content"><h1>One folder for My Drive</h1>
-<p class="lede">With full Google Drive™ access, open <strong>Home › DriveDrop</strong> in GNOME Files. You’ll see the files and folders in My Drive alongside Shared drives and Shared with me.</p>
-<img class="shot" src="app.png" alt="DriveDrop window showing a sample account with three example transfers">
-<h2>Open a file</h2><p>Browsing requests names and details. Double-click to download a file. Preview and search tools may download files too.</p>
-<h2>Save an edit</h2><p>Changes to an ordinary file sync to the same Drive item. Wait for the green check before switching computers. A blue arrow indicates a downloaded copy.</p>
-<h2>Make a folder</h2><p>Add a folder called <strong>Projects</strong>. It appears at the top of My Drive. Inside another folder, it appears there instead.</p>
-<h2 class="steps">Things worth knowing</h2>
-<details><summary>What happens if I delete something?</summary><p>Moving a synced item to Trash affects the original and other computers. Use <a href="https://drive.google.com/drive/trash">Google Drive Trash</a> to restore it. Moving a folder affects its contents. Keep a separate backup.</p></details>
-<details><summary>Can I edit Google Docs?</summary><p>DriveDrop opens Google documents as read-only exports. Edit their originals in your browser. Ordinary files such as text and office documents can sync edits where you have permission.</p></details>
-<details><summary>What if two computers edit at once?</summary><p>Close the editor and save an extra copy outside both DriveDrop folders. Compare your changes with the website version. DriveDrop can flag conflicts, but it can’t merge changes or prevent every simultaneous overwrite.</p></details>
-<details><summary>Where are older uploads?</summary><p>Earlier versions used a folder called DriveDrop in My Drive. During upgrade, local copies are grouped under that same folder. Leave it in place until every computer has upgraded.</p></details>
-<details><summary>Which systems are supported?</summary><p>The current build targets Fedora with GNOME Files. Debian, Arch and Flatpak packages are not available yet.</p></details></main>
-<footer><span>DriveDrop for Linux · GPL v3+</span><div><a href="privacy.html">Privacy</a>
-<a href="terms.html">Terms</a>
-<a href="support.html">Support</a></div></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to use DriveDrop | Files, folders and sync</title>
+  <meta name="description" content="Open a file on one Linux computer and pick up where you left off on another. Learn what the status icons mean and how to restore a file.">
+  <link rel="canonical" href="https://drivedropforlinux.com/guide.html">
+  <meta property="og:title" content="How to use DriveDrop | Files, folders and sync">
+  <meta property="og:description" content="Open a file on one Linux computer and pick up where you left off on another. Learn what the status icons mean and how to restore a file.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DriveDrop for Linux">
+  <meta property="og:url" content="https://drivedropforlinux.com/guide.html">
+  <meta property="og:image" content="https://drivedropforlinux.com/app.png">
+  <meta property="og:image:alt" content="DriveDrop on Fedora showing recent transfers with a sample account">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#e7f7ff">
+  <link rel="icon" href="drive.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="details">
+<header>
+  <a class="brand" href="index.html"><img src="drive.svg" alt="">DriveDrop</a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="guide.html" aria-current="page">How it works</a>
+    <a href="download.html">Releases</a>
+    <a class="gh" href="https://github.com/mn2703029/drivedrop-site" aria-label="DriveDrop website on GitHub" rel="noreferrer noopener"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .6a11.7 11.7 0 00-3.69 22.8c.58.1.8-.26.8-.56v-2.2c-3.27.71-3.96-1.38-3.96-1.38-.53-1.36-1.3-1.72-1.3-1.72-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.8 2.75 1.28 3.42.98.1-.76.41-1.28.74-1.58-2.61-.3-5.36-1.3-5.36-5.8 0-1.29.46-2.35 1.22-3.17-.12-.3-.53-1.5.12-3.12 0 0 1-.32 3.23 1.2a11.1 11.1 0 015.86 0c2.24-1.52 3.23-1.2 3.23-1.2.65 1.62.24 2.83.12 3.12.76.82 1.22 1.88 1.22 3.17 0 4.5-2.76 5.49-5.37 5.79.42.36.79 1.08.79 2.17v3.25c0 .31.21.67.8.56A11.7 11.7 0 0012 .6Z"/></svg>GitHub</a>
+  </nav>
+</header>
+<main class="content">
+<h1>One folder for My Drive</h1>
+  <p class="lede">With full access, open <strong>Home → DriveDrop</strong> in GNOME Files. Your Google Drive™ files are right there, including <strong>Shared with me</strong> and <strong>Shared drives</strong>.</p>
+  <img class="shot" src="app.png" width="486" height="600" alt="DriveDrop showing a sample account, the Open in Files button and three recent transfers">
+  <h2>Start on one computer</h2>
+  <p>Make a folder called <strong>Projects</strong> inside DriveDrop and copy a text file into it. The folder appears at the top of My Drive. You can close the DriveDrop window while the transfer finishes.</p>
+  <h2>Pick up on another</h2>
+  <p>On a second computer connected to the same account, open <strong>Projects</strong> and double-click the file. DriveDrop downloads it and opens it in your usual editor.</p>
+  <p>Save an edit and close the file. DriveDrop updates the original if you have permission. Wait for the green check before opening the file on your first computer again.</p>
+  <h2 class="steps">What the icons mean</h2>
+  <dl class="icons">
+    <dt><img src="cloud.svg" alt=""> Online only</dt><dd>You can see the file in the folder. Opening it downloads a copy. Previews, searches and backup tools can also trigger a download.</dd>
+    <dt><img src="downloaded.svg" alt=""> Downloaded</dt><dd>A copy is on this computer. The blue arrow alone doesn’t confirm that edits have synced.</dd>
+    <dt><img src="synced.svg" alt=""> Synced</dt><dd>The local copy matched Google Drive at the last check.</dd>
+  </dl>
+  <h2>Organize your files</h2>
+  <p>Rename a folder or move it within the same drive and the change applies to its contents too. Check who can see a shared folder before you move files into it.</p>
+  <p><strong>Moving a file to Trash also trashes the original in Drive.</strong> If you want a separate copy on your desktop, use Copy and Paste. Moving a file out of DriveDrop can remove the original.</p>
+  <h2>Common questions</h2>
+  <details><summary>Can I edit Google Docs, Sheets or Slides?</summary><p>DriveDrop opens these as read-only exports. Edit the original in your browser. For regular files, such as text documents or spreadsheets you’ve uploaded, save your changes in your desktop app.</p></details>
+  <details><summary>What happens if two people edit a file at once?</summary><p>DriveDrop can flag conflicting edits, but it can’t merge them. Simultaneous saves can overwrite changes. If you see <strong>Needs attention</strong>, <a href="support.html#conflicts">save a separate copy</a> before comparing versions.</p></details>
+  <details><summary>Why do I see a second DriveDrop folder?</summary><p>Older versions put uploads in a folder named DriveDrop. Leave it in place until all your computers have upgraded and finished syncing. Limited access also uses a separate folder. In that mode, edits upload as copies and deletions stay local.</p></details>
+  <details><summary>Which Linux distributions can I use?</summary><p>The first release targets Fedora Workstation with GNOME Files. See <a href="download.html">Releases</a> for availability.</p></details>
+  <p>Need a hand? <a href="support.html">Get help with DriveDrop</a>.</p>
+</main>
+<footer>
+  <span>DriveDrop for Linux · GPL v3+</span>
+  <div><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></div>
+</footer>
+</body>
+</html>

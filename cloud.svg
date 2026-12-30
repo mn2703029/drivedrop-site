@@ -1,0 +1,6 @@
+<!-- SPDX-FileCopyrightText: 2026 DriveDrop contributors -->
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <path d="M4.5 13a3.5 3.5 0 0 1-.68-6.93A4.6 4.6 0 0 1 12.8 7a3.05 3.05 0 0 1-.85 6Z"
+        fill="#ecf7ff" stroke="#176cc4" stroke-width="1.7" stroke-linejoin="round"/>
+</svg>
